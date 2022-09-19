@@ -21,7 +21,10 @@ Data is presented in TS interface format.
 {
   id: string,
   title: string,
-  questions: Array<Question>
+  questions: Array<Question>,
+  adminKey: string,
+  _ct: number,
+  _md: number
 }
 ```
 
@@ -64,11 +67,19 @@ Data is presented in TS interface format.
 {
   id: string,
   quizId: string,
-  answers: Array<Answer>
+  answers: Array<Answer>,
+  _ct: number
 }
 ```
 
-
+###### Answer
+```ts
+{
+  id: string,
+  questionId: string,
+  answerId: string
+}
+```
 
 #### Access patterns
 
