@@ -83,6 +83,16 @@ Data is presented in TS interface format.
 
 #### Access patterns
 
+
+
+Key | Entity Type | Contains
+-- | -- | --
+quiz#\<ID> | quiz | secret, questions, ...
+quiz#\<ID>#submission#\<SUBMISSION_ID> | quiz_submission | id, answers, ...
+
+
+
+
 ### Frontend requirements
 
 ### Backend requirements
