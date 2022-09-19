@@ -82,16 +82,12 @@ Data is presented in TS interface format.
 ```
 
 #### Access patterns
-
-
+We should be able to access the quiz and it's submission with ID. In case admin wants to receive all question submissions etc. adminKey is compared after the fetch.
 
 Key | Entity Type | Contains
 -- | -- | --
-quiz#\<ID> | quiz | secret, questions, ...
+quiz#\<ID> | quiz | adminKey, questions, ...
 quiz#\<ID>#submission#\<SUBMISSION_ID> | quiz_submission | id, answers, ...
-
-
-
 
 ### Frontend requirements
 
