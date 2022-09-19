@@ -102,4 +102,5 @@ quiz#\<ID>#submission#\<SUBMISSION_ID> | quiz_submission | id, answers, ...
 * User should be able to play quiz
 
 ### Ending notes
+Let's create issues based on the requirements and planned out data structures.
 
