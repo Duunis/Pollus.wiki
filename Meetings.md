@@ -89,11 +89,17 @@ Key | Entity Type | Contains
 quiz#\<ID> | quiz | adminKey, questions, ...
 quiz#\<ID>#submission#\<SUBMISSION_ID> | quiz_submission | id, answers, ...
 
-### Frontend requirements
-
-### Backend requirements
-
-### User stories
+### Features
+* Accessibility should be top notch
+  * Able to use it without eyes
+* User should be able to create a quiz
+  * User should be able to add x amount of questions
+  * User should be able to add 1-4 possible answers
+  * User should be able to add image, video or formatted code blocks to the questions
+* User should be able to share the quiz to other users
+* User should be able to edit the quiz later
+* User should be able to view quiz results
+* User should be able to play quiz
 
 ### Ending notes
 
