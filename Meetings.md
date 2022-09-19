@@ -83,9 +83,9 @@ Data is presented in TS interface format.
 
 #### Access patterns
 
-### Front-end requirements
+### Frontend requirements
 
-### Back-end requirements
+### Backend requirements
 
 ### User stories
 
