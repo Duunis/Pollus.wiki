@@ -1,4 +1,5 @@
-##### QUIZ
+# Data structure
+## QUIZ
 ```ts
 {
   id: string,
@@ -10,7 +11,7 @@
 }
 ```
 
-###### Question
+### Question
 ```ts 
 {
   id: string,
@@ -20,7 +21,7 @@
 }
 ```
 
-###### Answer
+### Answer
 ```ts
 {
   id: string,
@@ -29,7 +30,7 @@
 }
 ```
 
-###### Widget
+### Widget
 ```ts
 {
   type: 'CODE',
@@ -44,7 +45,7 @@
 }
 ```
 
-##### QUIZ_SUBMISSION
+## QUIZ_SUBMISSION
 ```ts
 {
   id: string,
@@ -53,7 +54,7 @@
   _ct: number
 }
 ```
-###### Answer
+### Answer
 ```ts
 {
   id: string,
@@ -62,7 +63,7 @@
 }
 ```
 
-#### Access patterns
+# Access patterns
 We should be able to access the quiz and it's submission with ID. In case admin wants to receive all question submissions etc. adminKey is compared after the fetch.
 
 Key | Entity Type | Contains
